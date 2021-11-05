@@ -1,1 +1,4 @@
 Welcome to the TemaTres-Vocabulary-Server wiki!
+
+See general info here:
+"readme.md":https://github.com/tematres/TemaTres-Vocabulary-Server/blob/master/readme.md

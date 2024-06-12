@@ -1,61 +1,47 @@
-== Installing TemaTres ==
+Sure! Here are the step-by-step instructions for installing the free tool Tematres in English:
 
-=== Requirements ===
+### Step-by-Step Instructions for Installing Tematres
 
-To install TemaTres you will need:
+1. **System Requirements**:
+   - Ensure your server meets the following requirements:
+   - HTTP server (with mod_rewrite enabled)
+   - MySQL version 5.0 or greater (or mariaDB)
+   - PHP scripting language 7.4 or greater is required
+   - PHP modules: cURL, php-xml
 
-* A web server. Most users use Apache, but TemaTres seems to work fine under any web server that supports PHP, such as IIS (Internet Information Server) on Windows platforms.
+2. **Download Tematres**:
+   - Go to the official Tematres website: [Tematres Downloads](https://github.com/tematres/TemaTres-Vocabulary-Server/releases).
+   - Download the latest version of the Tematres package.
 
-* An installation of PHP (since 7.x).
+3. **Upload Files to Your Server**:
+   - Unzip the downloaded Tematres package on your local machine.
+   - Use an FTP client (e.g., FileZilla) to upload the extracted files to your web server. Place them in the desired directory (e.g., `public_html/tematres`).
 
-* A database server. TemaTres uses MySQL or DBmaria. 
+4. **Set Up Database**:
+   - Configure your database connection in TEMATRES_PATH/vocab/db.tematres.php
 
-=== Installation ===
+5. **Run the Installation Script**:
+   - Open your web browser and navigate to the Tematres installation URL, which will be something like `http://yourdomain.com/tematres/install.php`.
+ 
+6. **Secure the Installation**:
+   - After completing the installation, delete the `install.php` file from the Tematres directory to prevent unauthorized access.
 
-There are three steps in the installation process
-
-1) Unpack the TemaTres files in a directory which can be accessed by your web server (eg /var/www/tematres   or c\xampp\htdocs\tematres )
-
-2) Edit the database configuration file. This is  db.tematres.php. It is located in the default directory of the controlled vocabulary. (eg /var/www/tematres/vocab/).
-
- Selecting the type of database server to use. If left blank it will use MySql.
- $ DBCFG ["DBdriver"] = "";
-
- IP address or name of the database server, for example, localhost
- $ DBCFG ["Server"] = "localhost";
- Name of the database
- $ DBCFG ["DBName"] = "tematres";
-
- User name to connect to the database
- $ DBCFG ["dblogin"] = "root";
-
- User password to connect to the database  
- $ DBCFG ["dbpass"] = "";
-
- Prefix for tables in this controlled vocabulary
- $ DBCFG ["dbprefix"] = "lc_";
+7. **Initial Configuration and Use**:
+   - Log in with the administrator credentials you set during the installation process.
+   - Configure your vocabulary settings, import data if necessary, and start using Tematres for managing your vocabularies and thesauri.
 
 
+You can change the "vocab" directory to any name. To create other or many vocabularies,  copy "vocab" directory (eg: vocab2, etc) and change the params of db.tematres.php (eg: change the tables prefix).
 
+## Update from a previous version of Tematres
+To update from previous Tematres versions:
+1. Make a backup of your data (Login as admin: Menu -> Administration -> Export: Select SQL (backup)
+2. Copy the code of Tematres 3.2 in the web path directory, config the database connection credentials in db.tematres.php or maintain the previous db.tematres.php
+3. Login as admin: Menu -> Administration -> Database maintenance -> Update from 2.x -> 3.2
 
-3) Go to the TemaTres installation directory with your browser. You will need to provide a name for the vocabulary, to add your name as the administrator and to provide an email and password, which you will use to log in subsequently. 
+### Troubleshooting Tips
+- **PHP Errors**: Ensure your server meets the PHP version requirements and has all necessary extensions enabled.
+- **Database Connection Issues**: Double-check your database credentials in the `db.tematres.php` file.
 
+By following these steps, you should have a fully functional Tematres installation ready to manage your vocabularies and thesauri.
 
-
-
-'''NOTE:''' It is possible to add a new directory for each new vocabulary. This can be done by copying the existing vocab folder (eg /vocab2 ), and using this as the target for your browser (eg /localhost/tematres/vocab2. ). For each new vocab folder you will need to edit the database configuration file. When you first use the new vocab folder you will need to follow the same process of entering new vocabulary and administrator details. If you want to use the same database for the new vocabulary, you can simply change the prefix for the tables in the new controlled vocabulary.
-
-
-
-=== Problem with MySql mode ===
-
-Change config file  included in /etc/mysql/my.cnf.
-
-[mysqld]
-sql_mode=""
-
-
-After this change run below commands
-
-sudo service mysql stop
-sudo service mysql start

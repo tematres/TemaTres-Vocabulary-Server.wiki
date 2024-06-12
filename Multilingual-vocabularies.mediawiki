@@ -9,6 +9,18 @@ This option is useful if the target vocabulary does not exist or the terminology
 Here an example of this model: https://vocabularyserver.com/turismo/
 The main vocabulary is spanish, and the other languages are target vocabularies.
 
+Advantages of this model:
+* Allows mapping and establishment of nominal reference vocabularies where vocabularies do not exist or are unavailable.
+* Mapped terms can be retrieved on search and alphabetical browsing.
+* It provides full control over the management of the terms from the reference vocabularies.
+* The mapping relations are normalised, allowing complete, partial or non-equivalence relations. 
+
+Disadvantages of this model:
+* Nominal mappings are set on the resulting complex inferences or develop other advanced processes
+* When were they recorded many vocabularies of reference (10 languages, for example) search operations generate results irrelevant and inaccurate, since it includes the results of all reference vocabularies.
+* If changes in the actual reference vocabulary, there are no automatic mechanisms alert and updated text
+
+
 '''How to register a target vocabulary:''' 
 # Login as administrator TemaTres.
 # Main Menu -> Administration -> vocabulary configuration -> add reference vocabulary.
@@ -28,6 +40,15 @@ This option can be useful for medium and large projects managed by multilingual 
 An example of the federated model: https://vocabularyserver.com/eurovoc/
 There are N vocabularies who are mapped by terminological web services.
 
+Advantages of this model:
+* A wide range of terminology mappings can be set, with a unique URI for each mapping terminology. Relationships can  be described in terms consistent with the linked data model.
+* An unlimited number of reference vocabularies can be added without impacting on the functionality and performance of each.
+* It is a federated model therefore has an autonomous user schema for each vocabulary. It has automated mechanisms for federated updating of terms, which means that if a term is changed or removed in a reference vocabulary, the changes are notified to the original vocabulary.
+* Mapping relations are not standardised, therefore it is therefore possible to establish relationships between all vocabularies, such as translation, extension, equivalence. 
+
+Disadvantages of this model:
+* It is only possible to use this model where vocabularies are provided as a web service.
+* By allowing different types of relationships, there is a greater reliance on the judgement of those creat
 
 
 '''Registering a target vocabulary:''' 

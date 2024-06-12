@@ -6,7 +6,7 @@ There are two possible models to implement multilngual controlled vocabulary:
 This model contains in the same vocabulary the terms from source vocabulary and the equivalence to the terms in target vocabularies. All vocabularies (source and target vocabulary vocabulary) are managed by the same instance of TemaTres.
 This option is useful if the target vocabulary does not exist or the terminology services are not available or there are incomplete terminological correspondences.
 
-Here an example of this model: http://vocabularyserver.com/turismo/
+Here an example of this model: https://vocabularyserver.com/turismo/
 The main vocabulary is spanish, and the other languages are target vocabularies.
 
 '''How to register a target vocabulary:''' 
@@ -25,7 +25,7 @@ The main vocabulary is spanish, and the other languages are target vocabularies.
 This model allows to establish independent relationships between different vocabularies or languages, whether equivalence relations between languages or other possible relationships between terms and concepts. Each of the vocabularies of destination (target vocabulary) should be able to offer web services according to the TemaTres pattern terminology services. Through these services, the source vocabulary can search terms in the target vocabularies and establish relationships between terms.
 This option can be useful for medium and large projects managed by multilingual terminologist team.
 
-An example of the federated model: http://vocabularyserver.com/eurovoc/
+An example of the federated model: https://vocabularyserver.com/eurovoc/
 There are N vocabularies who are mapped by terminological web services.
 
 
@@ -37,7 +37,7 @@ There are N vocabularies who are mapped by terminological web services.
 *  Key reference: the legend will appear on screen next to each term
 *  Tag Reference: is a label describing the type of relationship terminology (eg EQ, EQP)
 *  Language: language code of the vocabulary of reference (target vocabulary)
-*  URL of web service terminology: URL from which the reference vocabulary TemaTres offers web services terminology. The service must be enabled on the target vocabulary (target vocabulary). EJ: http://www.r020.com.ar/tematres/demo/services.php
+*  URL of web service terminology: URL from which the reference vocabulary TemaTres offers web services terminology. The service must be enabled on the target vocabulary (target vocabulary). EJ: https://www.r020.com.ar/tematres/demo/services.php
  
 '''How to create a terminological equivalence'''
 # Find the word in the vocabulary of origin (source vocabulary), bone … our vocabulary, from which you want to create an equivalence relation terminology

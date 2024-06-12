@@ -2,7 +2,7 @@ There are two possible models to implement multilngual controlled vocabulary:
 # Model based on a one central vocabulary and many target vocabularies
 # Federated model
 
-== Model: One Pivot vocabulary and many satelital vocabularies: == 
+== Pivot Model: One Pivot vocabulary and many satelital vocabularies: == 
 This model contains in the same vocabulary the terms from source vocabulary and the equivalence to the terms in target vocabularies. All vocabularies (source and target vocabulary vocabulary) are managed by the same instance of TemaTres.
 This option is useful if the target vocabulary does not exist or the terminology services are not available or there are incomplete terminological correspondences.
 

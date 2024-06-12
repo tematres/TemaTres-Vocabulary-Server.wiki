@@ -2,30 +2,21 @@
 
 === Requirements ===
 
-
 To install TemaTres you will need:
 
+* A web server. Most users use Apache, but TemaTres seems to work fine under any web server that supports PHP, such as IIS (Internet Information Server) on Windows platforms.
 
-A web server. Most users use Apache, but TemaTres seems to work fine under any web server that supports PHP, such as IIS (Internet Information Server) on Windows platforms.
+* An installation of PHP (since 7.x).
 
-
-An installation of PHP (version 4.3.0 or later). PHP 5 is supported.
-
-
-A database server. TemaTres uses MySQL as a default, but it supports a variety of databases (eg Postgres, Oracle, MS Server). 
-
+* A database server. TemaTres uses MySQL or DBmaria. 
 
 === Installation ===
 
-
 There are three steps in the installation process
 
+1) Unpack the TemaTres files in a directory which can be accessed by your web server (eg /var/www/tematres   or c\xampp\htdocs\tematres )
 
-Step 1) Unpack the TemaTres files in a directory which can be accessed by your web server (eg /var/www/tematres   or c\xampp\htdocs\tematres )
-
-
-Step 2) Edit the database configuration file. This is  db.tematres.php. It is located in the default directory of the controlled vocabulary. (eg /var/www/tematres/vocab/).
-
+2) Edit the database configuration file. This is  db.tematres.php. It is located in the default directory of the controlled vocabulary. (eg /var/www/tematres/vocab/).
 
  Selecting the type of database server to use. If left blank it will use MySql.
  $ DBCFG ["DBdriver"] = "";
@@ -42,12 +33,12 @@ Step 2) Edit the database configuration file. This is  db.tematres.php. It is lo
  $ DBCFG ["dbpass"] = "";
 
  Prefix for tables in this controlled vocabulary
- $ DBCFG ["dbprefix"] = "LC_";
+ $ DBCFG ["dbprefix"] = "lc_";
 
 
 
 
-Step 3) Go to the TemaTres installation directory with your browser. You will need to provide a name for the vocabulary, to add your name as the administrator and to provide an email and password, which you will use to log in subsequently. 
+3) Go to the TemaTres installation directory with your browser. You will need to provide a name for the vocabulary, to add your name as the administrator and to provide an email and password, which you will use to log in subsequently. 
 
 
 

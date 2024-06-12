@@ -1,5 +1,5 @@
 
-Registering a target vocabulary:# 
+# Registering a target vocabulary
 1. Login as administrator TemaTres.
 2. Main Menu -> Administration -> vocabulary configuration -> add reference vocabulary remote (via web services).
 3. Record the following information:

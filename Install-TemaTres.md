@@ -1,5 +1,3 @@
-Sure! Here are the step-by-step instructions for installing the free tool Tematres in English:
-
 ### Step-by-Step Instructions for Installing Tematres
 
 1. **System Requirements**:
@@ -31,13 +29,13 @@ Sure! Here are the step-by-step instructions for installing the free tool Tematr
    - Configure your vocabulary settings, import data if necessary, and start using Tematres for managing your vocabularies and thesauri.
 
 
-You can change the "vocab" directory to any name. To create other or many vocabularies,  copy "vocab" directory (eg: vocab2, etc) and change the params of db.tematres.php (eg: change the tables prefix).
+You can change the "vocab" directory to any name. To create other or many vocabularies, copy "vocab" directory (e.g.: vocab2, etc.) and change the parameters of db.tematres.php (e.g.: change the tables prefix).
 
 ## Update from a previous version of Tematres
 To update from previous Tematres versions:
-1. Make a backup of your data (Login as admin: Menu -> Administration -> Export: Select SQL (backup)
+1. Make a backup of your data (Login as admin: Menu → Administration → Export: Select SQL (backup)
 2. Copy the code of Tematres 3.2 in the web path directory, config the database connection credentials in db.tematres.php or maintain the previous db.tematres.php
-3. Login as admin: Menu -> Administration -> Database maintenance -> Update from 2.x -> 3.2
+3. Login as admin: Menu → Administration → Database maintenance → Update from 2.x → 3.2
 
 ### Troubleshooting Tips
 - **PHP Errors**: Ensure your server meets the PHP version requirements and has all necessary extensions enabled.

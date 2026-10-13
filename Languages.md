@@ -12,4 +12,5 @@ You will be approved as a translator for that language. You can then request to 
 **Note**: A language can have translators (for suggestions and votes) and Proofreaders (to translate + votes + translations approval)
 
 ## Download translations
-Community translations available here: [https://crowdin.com/project/tematres](https://crowdin.com/project/tematres)
+
+Community translations available [here](https://crowdin.com/project/tematres).
